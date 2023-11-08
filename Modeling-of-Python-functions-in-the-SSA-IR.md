@@ -14,4 +14,4 @@ The `TypeReference` corresponding to this function is:
 
     <PythonLoader,Lscript pretrain_paired_tf.py/get_num_samples>
 
-Thus, it would seem that Python functions are modeled as objects and the "method" part of the `MethodReference` is a synthetic `do()`. This decision makes sense if you think of how functions are handled in Python; they are first-class entities (objects). From the above example, `get_num_samples()` is an instance of the "class" `script pretrain_paired_tf.py/get_num_samples` and the method that executes when `get_num_samples()` runs is `d()`.
+Thus, it would seem that Python functions are modeled as objects and the "method" part of the `MethodReference` is a synthetic `do()`. This decision makes sense if you think of how functions are handled in Python; they are first-class entities (objects). From the above example, `get_num_samples()` is an instance of the "class" `script pretrain_paired_tf.py/get_num_samples` and the method that executes when `get_num_samples()` runs is `do()`.
